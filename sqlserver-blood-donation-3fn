@@ -1,0 +1,12 @@
+sqlserver-blood-donation-3fn/
+├── 01_database_design/
+│   ├── er_diagram_before_after.png
+│   └── 01_ddl_3fn_tables.sql
+├── 02_migration/
+│   └── 02_migrate_donacion_3fn.sql
+├── 03_optimization/
+│   └── 03_indexes_and_views.sql
+├── 04_validation/
+│   └── 04_rowcount_and_rnc_checks.sql
+├── .gitignore
+└── README.md
